@@ -15,6 +15,7 @@
 | generated_reviews_enth                                   | generated_reviews_enth is created as part of scb-mt-en-th-2020 for machine translation task. |                                                              | CC BY-SA 4.0    | AI Research Institute of Thailand (AIResearch)               | [GitHub](https://github.com/vistec-ai/generated_reviews_enth) |
 | FLORES-101                                               | FLORES-101 is a Many-to-Many multilingual translation benchmark dataset for 101 languages. |                                                              |                 | Facebook                                                     | [GitHub](https://github.com/facebookresearch/flores)         |
 | thai_usembassy                                               | This dataset collect all Thai & English news from U.S. Embassy Bangkok. |                                                              |       CC-0          | PyThaiNLP                                                     | [HuggingFace](https://huggingface.co/datasets/pythainlp/thai_usembassy)         |
+| Health Vietnam                                               | 8-language medical & clinical parallel CSV exports and 15-language health directory covering Thai, Vietnamese, Khmer, Lao, Burmese, Indonesian, Chinese and English | 9,748 CSV rows                                               | CC BY 4.0       | Health Vietnam                                               | [GitHub](https://github.com/healthvietnam/healthvietnam.com/tree/main/exports) |
 
 ## Software
 
